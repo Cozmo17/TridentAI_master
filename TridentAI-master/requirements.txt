@@ -1,0 +1,39 @@
+# Core Data Science
+numpy
+pandas
+scikit-learn
+
+# Deep Learning
+torch
+transformers
+
+# Time Series Forecasting
+prophet
+ta
+
+# Reinforcement Learning
+gymnasium
+stable-baselines3
+
+# Financial Data
+yfinance
+
+# Web & NLP
+beautifulsoup4
+requests
+lxml
+
+# UI/Visualization
+streamlit
+plotly
+
+# Logging & Tracking
+mlflow
+
+# Testing
+pytest
+pytest-cov
+
+# Development
+black
+flake8
